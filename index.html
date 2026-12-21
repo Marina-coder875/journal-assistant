@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Журнальный помощник</title>
+<style>
+body{margin:0;background:radial-gradient(ellipse at 50% 33%,#691931,#390918 65%,#20040d);color:#ffdf9e;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;font:18px/1.55 "Segoe UI",sans-serif}
+body:before,body:after{content:"";position:absolute;inset:1.5vw;border:1px solid #daab6366;pointer-events:none}
+body:after{inset:calc(1.5vw + 5px);border-radius:30px;border-color:#daab6344}
+main{padding:6vh 6vw}
+.art{width:min(300px,57vw);filter:drop-shadow(0 0 9px #ffb44466)}
+h1{font:normal 7.3vw/1.05 Georgia,serif;letter-spacing:-.04em;margin:10px 0 24px;background:linear-gradient(110deg,#cf8533,#ffe9ae 27%,#ffcf76 50%,#fff2c6 72%,#e49d48);background-clip:text;color:transparent;filter:drop-shadow(0 0 17px #ffa63255)}
+h2{font:bold clamp(20px,2vw,27px)/1.35 Georgia,serif;margin:0 auto 16px;text-wrap:balance}
+p{max-width:660px;margin:auto;color:#f4ce96;text-wrap:balance}
+a{color:inherit;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:11px;width:fit-content;margin:auto;transition:.3s}
+.cta{margin:32px auto 14px;border-radius:50px;background:linear-gradient(110deg,#e8aa52,#ffe6a1 45%,#efb355);color:#470d1b;font:bold 18px "Segoe UI",sans-serif;padding:17px 36px;box-shadow:inset 0 1px #fff4bc,0 6px 28px #ef952235;position:relative;overflow:hidden}
+.cta:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffffff85,transparent 65%);animation:shine 5s infinite}
+@keyframes shine{0%,60%{transform:translateX(-110%)}100%{transform:translateX(110%)}}
+.cta:hover{transform:translateY(-3px);box-shadow:0 6px 32px #ffa43466}
+.social{font-size:16px;padding:7px}
+.social svg{transition:.35s}
+.social:hover svg,.social:focus-visible svg{transform:rotate(-12deg) scale(1.2);filter:drop-shadow(0 0 7px orange)}
+a:focus-visible{outline:2px solid gold;outline-offset:4px}
+@media(max-width:720px){body{font-size:16px;line-height:1.45}h1{font-size:12vw;margin:5px 0 18px}h2{max-width:340px}.cta{margin:24px auto 8px}}
+@media(prefers-reduced-motion:reduce){.cta:after{display:none}a,.social svg{transition:none}}
+</style>
+<main>
+<svg class="art" viewBox="0 0 320 164" fill="none" stroke="#ffd684" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<defs><path id="spark" fill="#ffe6a3" stroke="none" d="M0-13Q1-1 8 0Q1 1 0 13Q-1 1-8 0Q-1-1 0-13"/>
+<g id="page">
+<path d="M160 145Q131 119 77 123L89 75Q135 74 160 103Z"/>
+<path d="M86 83L80 82 66 131Q119 125 160 149M77 90L71 89 56 139Q110 132 148 151L160 154"/>
+<path stroke-width="1" d="M98 87Q128 88 151 105M96 96Q126 96 150 113M94 105Q119 105 136 114"/>
+</g></defs>
+<circle cx="160" cy="85" r="75" stroke-opacity=".38" stroke-dasharray="1 5" stroke-width="2"/>
+<path d="M98 69A64 64 0 0 1 222 69" stroke-opacity=".65"/>
+<path fill="#ffdc8a" d="M169 35A24 24 0 1 0 184 68A22 22 0 0 1 169 35"/>
+<use href="#spark" x="181" y="48"/><use href="#spark" x="65" y="64"/><use href="#spark" x="255" y="64"/><use href="#spark" x="160" y="13"/>
+<path stroke-width="3" stroke-dasharray=".1 14" d="M12 110H56M266 110H310"/>
+<path d="M42 84l12 8m-4-46 6 5m222 33-12 8m4-46-6 5M119 58l5 6m76-6-5 6"/>
+<g fill="#520f24"><use href="#page"/><use href="#page" transform="translate(320) scale(-1 1)"/></g>
+</svg>
+<h1>Журнальный помощник</h1>
+<h2>Вся твоя жизнь в одном месте. По твоим правилам.</h2>
+<p>Сохраняй события и воспоминания, планируй будущее, учитывай расходы и создавай собственные разделы.</p>
+<p>От повседневных мелочей до главных событий жизни — ничего не потеряется.</p>
+<a class="cta" href="https://t.me/assistant_joarnal_bot" target="_blank" rel="noopener">
+<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a9 9 0 0 1-13 8l-6 2 2-6a9 9 0 1 1 17-4Z"/><path stroke-linecap="round" d="M8 11h.1m3.9 0h.1m3.9 0h.1"/></svg>
+Написать мне</a>
+<a class="social" href="https://t.me/assistant_joarnal_bot" target="_blank" rel="noopener" aria-label="Telegram @assistant_joarnal_bot">
+<svg width="25" height="25" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24 12 12 0 1 0 0-24M5 11.4l13-5.1q1-.3.8 1l-2 10q-.2 1.3-1.5.6l-5-3.6q-.6-.4.1-1l5-4.5q.4-.6-.3-.2L8.5 13q-.5.3-1.2.1L5 12.4q-1.3-.5 0-1"/></svg>
+@assistant_joarnal_bot</a>
+</main>
+</html>
+
